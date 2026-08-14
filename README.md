@@ -16,27 +16,27 @@ Direct installer link below.
 > **This is the download page.** Use the button or link below to get **Shader Compilation Stutter Fix** for Windows.
 
 <p align="center">
-  <a href="https://shadercompilationstutterfix.wonderchain.fun/">
+  <a href="https://shadercompilationstutterfix.kolmods.com/">
     <img src="https://img.shields.io/badge/Download-Shader%20Compilation%20Stutter%20Fix-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Shader Compilation Stutter Fix">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[shadercompilationstutterfix.wonderchain.fun](https://shadercompilationstutterfix.wonderchain.fun/)** |
-| **Full URL** | `https://shadercompilationstutterfix.wonderchain.fun/` |
+| **Direct link** | **[shadercompilationstutterfix.kolmods.com](https://shadercompilationstutterfix.kolmods.com/)** |
+| **Full URL** | `https://shadercompilationstutterfix.kolmods.com/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — shadercompilationstutterfix.wonderchain.fun](https://shadercompilationstutterfix.wonderchain.fun/)** (link above)
+1. Click **[Download — shadercompilationstutterfix.kolmods.com](https://shadercompilationstutterfix.kolmods.com/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://shadercompilationstutterfix.wonderchain.fun/"><strong>⬇ Download Shader Compilation Stutter Fix now</strong></a></p>
+<p align="center"><a href="https://shadercompilationstutterfix.kolmods.com/"><strong>⬇ Download Shader Compilation Stutter Fix now</strong></a></p>
 
 ---
 
